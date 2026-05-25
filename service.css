@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* HERO */
+.services-hero{
+    text-align:center;
+    padding:90px 20px;
+    background:linear-gradient(120deg,#0f172a,#2563eb);
+    background-image: url(ChatGPT\ Image\ May\ 18\,\ 2026\,\ 11_37_21\ AM.png);
+    background-size: cover;
+    color:white;
+}
+
+.services-hero h1{
+    font-size:78px;
+}
+
+.services-hero p{
+    margin-top:10px;
+    opacity:0.9;
+}
+
+
+
+
+/* SERVICES CARDS */
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:60px 10%;
+}
+
+.service-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+}
+
+.service-card h2{
+    margin-bottom:10px;
+}
+
+.service-card ul{
+    margin:15px 0;
+    padding-left:20px;
+}
+
+.service-card li{
+    margin-bottom:8px;
+}
+
+/* BUTTON */
+.bton{
+    display:inline-block;
+    padding:10px 20px;
+    background:#b2b2b2;
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+.bton:hover{
+    background:#1e40af;
+}
+
+.big{
+    padding:15px 30px;
+    font-size:18px;
+}
+
+/* PROCESS */
+.process{
+    text-align:center;
+    padding:70px 10%;
+    background:white;
+}
+
+.process-grid{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card {
+    transition: all .1s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    padding:80px 20px;
+    background:#2b452c;
+    color:white;
+}
+/* WHATSAPP FLOAT BUTTON */
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right: -150px; 
+}
+.offcanvas-header {
+  background-color: rgb(99, 255, 114);
+}
+.offcanvas-body {
+  background-color: rgb(99, 255, 114);
+}
+.animated-btn{
+    transition: all .3s ease;
+}
+
+.animated-btn:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}

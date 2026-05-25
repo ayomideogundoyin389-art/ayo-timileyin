@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(120deg,#0f172a,#2563eb);
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+/* CASE STUDIES */
+.case-container{
+    padding:70px 10%;
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.case-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.case-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.case-info{
+    padding:40px;
+}
+
+.case-info p{
+    margin:10px 0;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#ffffff;
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    border-radius:28px;
+    margin-top:10px;
+    border: 1px solid black;
+}
+
+.btn:hover{
+    background:#ffffff;
+    color: rgb(0, 0, 0);
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    transition: all -s1s ease;
+}
+
+.big{
+    padding:15px 30px;
+    font-size:18px;
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    padding:80px 20px;
+    background:#0f2a10;
+    color:white;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .case-card{
+        grid-template-columns:1fr;
+    }
+}
+/* WHATSAPP FLOAT BUTTON */
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right: -150px; 
+
+}
+.offcanvas-header {
+    background-color: rgb(99, 255, 114);
+}
+.offcanvas-body {
+    background-color: rgb(99, 255, 114);
+}
